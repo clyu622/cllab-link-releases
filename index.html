@@ -7,13 +7,14 @@
   <style>
     :root {
       color-scheme: dark;
-      --bg: #0c0d0f;
-      --surface: #15171b;
-      --border: #282c34;
-      --ink: #f3f1ec;
-      --muted: #a6aab3;
-      --accent: #4aefb5;
-      --warn: #f0b35e;
+      --bg: #000000;
+      --surface: #181818;
+      --border: #52514a;
+      --ink: #f7f3ef;
+      --muted: #a6a39d;
+      --accent: #ff6918;
+      --rose: #d6799c;
+      --warn: #ff6918;
     }
     * { box-sizing: border-box; }
     body {
@@ -29,9 +30,18 @@
     h2 { font-size: 1.15rem; margin: 28px 0 10px; }
     p, li { color: var(--muted); }
     strong { color: var(--ink); }
+    .dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--rose);
+      margin-right: 8px;
+      vertical-align: middle;
+    }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      background: #1d2026;
+      background: #242424;
       color: var(--ink);
       padding: 2px 6px;
       border-radius: 4px;
@@ -39,14 +49,13 @@
     }
     .card {
       background: var(--surface);
-      border: 1px solid var(--border);
       border-radius: 12px;
       padding: 20px;
       margin-top: 20px;
     }
     .notice {
       border-left: 3px solid var(--warn);
-      background: #1a1712;
+      background: #1a1410;
       padding: 12px 16px;
       border-radius: 8px;
       margin-top: 16px;
@@ -57,18 +66,20 @@
       margin-top: 10px;
       padding: 11px 18px;
       border-radius: 8px;
-      background: var(--accent);
-      color: #08130e;
+      background: var(--ink);
+      color: #000000;
       font-weight: 600;
       text-decoration: none;
     }
+    .btn:hover { background: var(--accent); color: #000000; }
     .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px; font-size: 0.95rem; }
-    a { color: var(--accent); }
+    a { color: var(--ink); text-decoration-color: var(--border); }
+    a:hover { color: var(--accent); }
     ol, ul { padding-left: 20px; margin: 8px 0; }
     .mono-box {
       overflow-x: auto;
-      background: #101216;
-      border: 1px solid var(--border);
+      background: #0e0e0e;
+      border: 1px solid #2c2b28;
       border-radius: 8px;
       padding: 10px 12px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -80,25 +91,26 @@
 </head>
 <body>
   <main>
-    <h1>Spatial Audio Link Firmware Releases</h1>
-    <p>Latest release: <strong>v0.1.6</strong> (pre-release) &middot; Profile: <code>native-full</code></p>
+    <h1><span class="dot"></span>Spatial Audio Link Firmware Releases</h1>
+    <p>Latest release: <strong>v0.1.7</strong> (pre-release) &middot; Profile: <code>native-full</code></p>
 
     <section class="card">
-      <h2>Download v0.1.6</h2>
+      <h2>Download v0.1.7</h2>
       <p>Download the official release archive directly for browser-based USB updates (do not unzip before uploading).</p>
-      <a class="btn" href="https://github.com/clyu622/cllab-link-releases/releases/download/v0.1.6/spatial-audio-link-v0.1.6-native-full.zip">
-        Download spatial-audio-link-v0.1.6-native-full.zip (3.20 MB)
+      <a class="btn" href="https://github.com/clyu622/cllab-link-releases/releases/download/v0.1.7/spatial-audio-link-v0.1.7-native-full.zip">
+        Download spatial-audio-link-v0.1.7-native-full.zip (3.33 MB)
       </a>
       <div class="links">
         <a href="SHA256SUMS">SHA256SUMS</a>
         <a href="latest.json">latest.json</a>
-        <a href="https://github.com/clyu622/cllab-link-releases/releases/tag/v0.1.6">GitHub Release v0.1.6</a>
+        <a href="https://github.com/clyu622/cllab-link-releases/releases/tag/v0.1.7">GitHub Release v0.1.7</a>
+        <a href="https://github.com/clyu622/cllab-link-releases/releases/tag/v0.1.6">Previous: v0.1.6</a>
       </div>
-      <div class="mono-box">SHA-256 (.zip): f12082115054c5bc0739c01cabc5413ee1fc4a2723d432681767e4f1a0c50426<br>SHA-256 (app .bin): 26c7879a6aa29cc3e11daa137ad9fc29d2c3b10db9e06e479d3976af95a30077</div>
+      <div class="mono-box">SHA-256 (.zip): 046f24856dd70a59abf256e0da8d0679c872ee23a41c053d83dd8f3f25e4439d<br>SHA-256 (app .bin): a43c83059f57a14712b61090985b5720468d0f24fbd438bb727e04af2425c7b3</div>
     </section>
 
     <div class="notice">
-      <strong>NVS Schema 10 Settings Reset Notice:</strong> Upgrading to <code>0.1.6</code> resets persisted device settings to <code>0.1.6</code> factory defaults (<code>LINE</code> input gain <code>+12 dB</code>, <code>MIC</code> input gain <code>+36 dB</code>, <code>LINE OUT</code> muted at <code>-40 dB</code>). Your device short ID and microSD recordings are preserved.
+      <strong>NVS Schema 11 Settings Reset Notice:</strong> Upgrading to <code>0.1.7</code> resets persisted device settings to <code>0.1.7</code> factory defaults (<code>LINE</code> <code>+12 dB</code>, <code>MIC</code> <code>+36 dB</code>, <code>LINE OUT</code> muted at <code>-40 dB</code>, <code>AUTO OFF</code> <code>NEVER</code>) to store persisted <code>ROUTE</code> selections and <code>AUTO OFF</code> presets. Your device short ID and microSD recordings are preserved.
     </div>
 
     <section class="card">
@@ -106,19 +118,18 @@
       <ol>
         <li><strong>Enter Maintenance Mode:</strong> Connect <strong>one Link</strong> over USB-C, open <code>SYS &rarr; CONFIG</code> on the panel, and hold the knob on <code>ENTER</code> until it restarts into Maintenance Mode.</li>
         <li><strong>Open Configurator:</strong> Open <a href="http://cllab-link.local"><code>http://cllab-link.local</code></a> (or <a href="http://192.168.7.1"><code>http://192.168.7.1</code></a>) in Chrome or Edge. Connect only one Link in Maintenance Mode when using <code>cllab-link.local</code>.</li>
-        <li><strong>Upload Release Archive:</strong> Go to the <code>UPDATE</code> tab, select <code>spatial-audio-link-v0.1.6-native-full.zip</code>, review the version comparison card, and click <strong>Upload and verify on device</strong>.</li>
+        <li><strong>Upload Release Archive:</strong> Go to the <code>UPDATE</code> tab, select <code>spatial-audio-link-v0.1.7-native-full.zip</code>, review the version comparison card, and click <strong>Upload and verify on device</strong>.</li>
         <li><strong>Switch &amp; Confirm:</strong> Once <code>VERIFIED</code>, hold the knob on <code>UPDATE</code> on the Link panel and keep <strong>RUN ON</strong> for <strong>60 seconds</strong> of normal operation to confirm the new firmware slot.</li>
       </ol>
     </section>
 
     <section class="card">
-      <h2>Highlights in v0.1.6</h2>
+      <h2>Highlights in v0.1.7</h2>
       <ul>
-        <li><strong><code>0.13</code> TE Studio Deck + STAGE UI:</strong> Reclaimed full-height studio layout, unified <code>VOL / NAV / EDIT / OFF</code> knob grammar, in-place <code>LINK &middot; FLOW</code> output monitor, <code>LINK &middot; ROUTE</code> matrix, and Down&ndash;Up touch target lock.</li>
-        <li><strong>6-In 2-Out USB Audio:</strong> Enumerates 6 capture channels (<code>ch 1&ndash;2 = LINE IN</code>, <code>ch 3&ndash;4 = RX 1</code>, <code>ch 5&ndash;6 = RX 2</code>) and stereo USB playback.</li>
-        <li><strong>Independent Input Gains:</strong> Separate persisted <code>LINE</code> (<code>+12 dB</code> default) and <code>MIC</code> (<code>+36 dB</code> default) input gains across <code>-12..+48 dB</code>.</li>
-        <li><strong>Audio Clocking:</strong> APLL I2S clock source (<code>I2S_CLK_SRC_APLL</code>) and updated codec initialization.</li>
-        <li><strong>Self-Service <code>.zip</code> Web OTA:</strong> Direct browser <code>.zip</code> extraction, version comparison, <code>cllab-link.local</code> mDNS discovery, and byte-accurate upload progress.</li>
+        <li><strong><code>0.13.1</code> Visual System &amp; Navigation Overhaul:</strong> Borderless <code>#181818</code> dark tiles, Warm Chalk White (<code>#F7F3EF</code>) focus, Signal Orange (<code>#FF6918</code>) &amp; Editorial Rose (<code>#D6799C</code>) micro-indicators, vivid 24-swatch stage palette, Direct Lit-Trace <code>LINK &middot; ROUTE</code>, fixed <code>ROUTE &rarr; FLOW &rarr; DECK</code> back stack, top <code>StatusBand</code> <code>&lsaquo;</code> / <code>&bull;&circ;</code> touch zones, and 1-tap <code>LINK &middot; FLOW</code> <code>MUTE</code>.</li>
+        <li><strong>Production <code>TS-4</code> Clock Sync &amp; Low-Latency <code>RX DATA</code>:</strong> Two-way capture-anchored playout (<code>&plusmn;40 &mu;s</code> lock) and decoupled low-latency <code>RX DATA</code> delivery with 5-slot Core-0 optimization.</li>
+        <li><strong>24-Bit Studio USB Audio:</strong> Unified <code>signed_s24</code> rounding, ES8390 POR restoration, and 6-in 2-out 48 kHz 24-bit duplex verified across <code>608.10 s</code> with zero underflows/overflows/xruns.</li>
+        <li><strong>Route Persistence, <code>CARD</code> Playback, <code>FORMAT</code>, <code>AUTO OFF</code>, Proposals &amp; USB Host:</strong> Unified <code>schema 11</code> route persistence (incl. <code>NET&uarr;</code>), unlocked <code>TAKES PLAY</code> / <code>ROUTE CARD</code>, <code>SYS &middot; CARD FORMAT</code>, battery-idle <code>SYS &middot; POWER AUTO OFF</code>, panel <code>ACCEPT</code>/<code>REJECT</code> for computer config proposals, bounded BQ27427 auto-recovery, and native <code>SYS &middot; USB ROLE</code> (<code>DEVICE</code> &harr; <code>HOST</code>).</li>
       </ul>
     </section>
   </main>
