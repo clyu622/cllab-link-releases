@@ -92,45 +92,44 @@
 <body>
   <main>
     <h1><span class="dot"></span>Spatial Audio Link Firmware Releases</h1>
-    <p>Latest release: <strong>v0.1.7</strong> (pre-release) &middot; Profile: <code>native-full</code></p>
+    <p>Latest release: <strong>v0.2.1</strong> (pre-release) &middot; Profile: <code>native-full</code></p>
 
     <section class="card">
-      <h2>Download v0.1.7</h2>
-      <p>Download the official release archive directly for browser-based USB updates (do not unzip before uploading).</p>
-      <a class="btn" href="https://github.com/clyu622/cllab-link-releases/releases/download/v0.1.7/spatial-audio-link-v0.1.7-native-full.zip">
-        Download spatial-audio-link-v0.1.7-native-full.zip (3.33 MB)
+      <h2>Download v0.2.1</h2>
+      <p>Download the official release archive directly for browser-based USB updates (do not unzip before uploading).<br><span lang="zh-Hans">下载 ZIP，通过浏览器用 USB 更新。上传前请勿解压。</span></p>
+      <a class="btn" href="https://github.com/clyu622/cllab-link-releases/releases/download/v0.2.1/spatial-audio-link-v0.2.1-native-full.zip">
+        Download spatial-audio-link-v0.2.1-native-full.zip (2.86 MB)
       </a>
       <div class="links">
         <a href="SHA256SUMS">SHA256SUMS</a>
         <a href="latest.json">latest.json</a>
-        <a href="https://github.com/clyu622/cllab-link-releases/releases/tag/v0.1.7">GitHub Release v0.1.7</a>
-        <a href="https://github.com/clyu622/cllab-link-releases/releases/tag/v0.1.6">Previous: v0.1.6</a>
+        <a href="https://github.com/clyu622/cllab-link-releases/releases/tag/v0.2.1">GitHub Release v0.2.1</a>
+        <a href="https://github.com/clyu622/cllab-link-releases/releases">All releases</a>
       </div>
-      <div class="mono-box">SHA-256 (.zip): 046f24856dd70a59abf256e0da8d0679c872ee23a41c053d83dd8f3f25e4439d<br>SHA-256 (app .bin): a43c83059f57a14712b61090985b5720468d0f24fbd438bb727e04af2425c7b3</div>
+      <div class="mono-box">SHA-256 (.zip): 866e2ec1c546fb69952807eb4df90e7f4e6beed82468d019a6fe387c624a90cd<br>SHA-256 (app .bin): 9f526d0914583c4d05bcb00d407e2455b7ba238c8128487dc7c96553aa868589</div>
     </section>
 
     <div class="notice">
-      <strong>NVS Schema 11 Settings Reset Notice:</strong> Upgrading to <code>0.1.7</code> resets persisted device settings to <code>0.1.7</code> factory defaults (<code>LINE</code> <code>+12 dB</code>, <code>MIC</code> <code>+36 dB</code>, <code>LINE OUT</code> muted at <code>-40 dB</code>, <code>AUTO OFF</code> <code>NEVER</code>) to store persisted <code>ROUTE</code> selections and <code>AUTO OFF</code> presets. Your device short ID and microSD recordings are preserved.
+      <strong>Before you update:</strong> read the <a href="https://github.com/clyu622/cllab-link-releases/releases/tag/v0.2.1">release notes</a>. An update can reset saved settings (this image stores settings in format 17): save yours first (step 3). Update all the Links of a room together: two versions may not hear each other.
+      <br><span lang="zh-Hans">更新前请读发布说明。设置可能重置（本版格式为 17），先按第 3 步备份。同一房间的 Link 请一起更新，否则可能互相听不到。</span>
     </div>
 
     <section class="card">
-      <h2>4-Step Browser Update Guide</h2>
+      <h2>Browser Update Guide · <span lang="zh-Hans">浏览器更新指南</span></h2>
       <ol>
-        <li><strong>Enter Maintenance Mode:</strong> Connect <strong>one Link</strong> over USB-C, open <code>SYS &rarr; CONFIG</code> on the panel, and hold the knob on <code>ENTER</code> until it restarts into Maintenance Mode.</li>
-        <li><strong>Open Configurator:</strong> Open <a href="http://cllab-link.local"><code>http://cllab-link.local</code></a> (or <a href="http://192.168.7.1"><code>http://192.168.7.1</code></a>) in Chrome or Edge. Connect only one Link in Maintenance Mode when using <code>cllab-link.local</code>.</li>
-        <li><strong>Upload Release Archive:</strong> Go to the <code>UPDATE</code> tab, select <code>spatial-audio-link-v0.1.7-native-full.zip</code>, review the version comparison card, and click <strong>Upload and verify on device</strong>.</li>
-        <li><strong>Switch &amp; Confirm:</strong> Once <code>VERIFIED</code>, hold the knob on <code>UPDATE</code> on the Link panel and keep <strong>RUN ON</strong> for <strong>60 seconds</strong> of normal operation to confirm the new firmware slot.</li>
+        <li><strong>Enter Maintenance Mode:</strong> Connect <strong>one Link</strong> over USB-C. On the panel open <code>SYS &rarr; CONFIG</code> (Link 0.1) or <code>MENU &rarr; SETUP &rarr; ABOUT &rarr; UPDATE</code> (Link 0.2), and hold <code>ENTER</code> (on 0.1 with the knob) until it restarts into Maintenance Mode.
+          <br><span lang="zh-Hans">用 USB-C 只接一台 Link。打开 SYS → CONFIG（0.1）或 MENU → SETUP → ABOUT → UPDATE（0.2），长按 ENTER（0.1 按住旋钮），重启进入维护模式。</span></li>
+        <li><strong>Open Configurator:</strong> Open <a href="http://cllab-link.local"><code>http://cllab-link.local</code></a> (or <a href="http://192.168.7.1"><code>http://192.168.7.1</code></a>) in Chrome or Edge. Connect only one Link in Maintenance Mode when using <code>cllab-link.local</code>.
+          <br><span lang="zh-Hans">用 Chrome 或 Edge 打开 http://cllab-link.local 或 http://192.168.7.1。</span></li>
+        <li><strong>Save Your Settings:</strong> On the <code>CONFIG</code> tab, click <strong>Export link.json</strong> at the bottom of the page under <strong>COMPARISON</strong> and keep the file.
+          <br><span lang="zh-Hans">在 CONFIG 页底部的 COMPARISON 下点 Export link.json，保存文件。</span></li>
+        <li><strong>Upload Release Archive:</strong> Go to the <code>UPDATE</code> tab, select <code>spatial-audio-link-v0.2.1-native-full.zip</code>, review the version comparison card, and click <strong>Upload and verify on device</strong>. Link 0.1.6 and 0.1.7 show a yellow <code>Project mismatch</code> there. This warning is a false alarm on those pages. Continue the upload.
+          <br><span lang="zh-Hans">在 UPDATE 选 <code>spatial-audio-link-v0.2.1-native-full.zip</code>，核对版本，点 Upload and verify on device。0.1.6 和 0.1.7 网页上的黄色 Project mismatch 是误报，可继续上传。</span></li>
+        <li><strong>Switch &amp; Confirm:</strong> Once <code>VERIFIED</code>, hold the knob on <code>UPDATE</code> on the Link panel and keep <strong>RUN ON</strong> for <strong>60 seconds</strong> of normal operation to confirm the new firmware slot. Change no setting, map or Link in that minute.
+          <br><span lang="zh-Hans">看到 VERIFIED 后，在 Link 的 UPDATE 上长按旋钮。保持 RUN ON，让设备正常运行 60 秒，确认更新。这一分钟里先别改设置和映射，也别接或放 Link。</span></li>
+        <li><strong>Restore Settings:</strong> If settings reset, return to maintenance mode. In <code>CONFIG</code> &rarr; <code>AFTER THE UPDATE</code>, choose your file and press <strong>Put back</strong> for name, colour, screen light, rest time and the LINE and laptop mix levels. For maps, import under <code>FILE</code> and check <code>COMPARISON</code> before <strong>Save to device</strong>. A map list replaces all maps. The file can also set <code>LINE</code> and <code>PHONES</code> output levels.
+          <br><span lang="zh-Hans">若设置重置，重进维护模式。在 CONFIG → AFTER THE UPDATE 选文件，点 Put back，恢复名称、颜色、亮度、熄屏时间和 LINE、电脑的混音电平。要恢复映射，在 FILE 导入，核对 COMPARISON，再点 Save to device。映射列表会替换全部映射，文件也可改变 LINE 和 PHONES 音量。</span></li>
       </ol>
-    </section>
-
-    <section class="card">
-      <h2>Highlights in v0.1.7</h2>
-      <ul>
-        <li><strong><code>0.13.1</code> Visual System &amp; Navigation Overhaul:</strong> Borderless <code>#181818</code> dark tiles, Warm Chalk White (<code>#F7F3EF</code>) focus, Signal Orange (<code>#FF6918</code>) &amp; Editorial Rose (<code>#D6799C</code>) micro-indicators, vivid 24-swatch stage palette, Direct Lit-Trace <code>LINK &middot; ROUTE</code>, fixed <code>ROUTE &rarr; FLOW &rarr; DECK</code> back stack, top <code>StatusBand</code> <code>&lsaquo;</code> / <code>&bull;&circ;</code> touch zones, and 1-tap <code>LINK &middot; FLOW</code> <code>MUTE</code>.</li>
-        <li><strong>Production <code>TS-4</code> Clock Sync &amp; Low-Latency <code>RX DATA</code>:</strong> Two-way capture-anchored playout (<code>&plusmn;40 &mu;s</code> lock) and decoupled low-latency <code>RX DATA</code> delivery with 5-slot Core-0 optimization.</li>
-        <li><strong>24-Bit Studio USB Audio:</strong> Unified <code>signed_s24</code> rounding, ES8390 POR restoration, and 6-in 2-out 48 kHz 24-bit duplex verified across <code>608.10 s</code> with zero underflows/overflows/xruns.</li>
-        <li><strong>Route Persistence, <code>CARD</code> Playback, <code>FORMAT</code>, <code>AUTO OFF</code>, Proposals &amp; USB Host:</strong> Unified <code>schema 11</code> route persistence (incl. <code>NET&uarr;</code>), unlocked <code>TAKES PLAY</code> / <code>ROUTE CARD</code>, <code>SYS &middot; CARD FORMAT</code>, battery-idle <code>SYS &middot; POWER AUTO OFF</code>, panel <code>ACCEPT</code>/<code>REJECT</code> for computer config proposals, bounded BQ27427 auto-recovery, and native <code>SYS &middot; USB ROLE</code> (<code>DEVICE</code> &harr; <code>HOST</code>).</li>
-      </ul>
     </section>
   </main>
 </body>
