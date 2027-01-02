@@ -1,14 +1,14 @@
 {
-  "version": "0.2.3",
-  "tag": "v0.2.3",
+  "version": "0.2.4",
+  "tag": "v0.2.4",
   "profile": "native-full",
   "prerelease": true,
-  "file": "spatial-audio-link-v0.2.3-native-full.zip",
-  "bytes": 3117618,
-  "sha256": "130b9a630132272f1c00eb661cb3cd86f88bc503e78d4ad8eb7038dfda6bde88",
-  "download_url": "https://github.com/clyu622/cllab-link-releases/releases/download/v0.2.3/spatial-audio-link-v0.2.3-native-full.zip",
-  "sha256sums_url": "https://github.com/clyu622/cllab-link-releases/releases/download/v0.2.3/SHA256SUMS",
-  "app_sha256": "c2d4d1dc4e9dd309db3d5e1e3cd5b9220cfad92d01c426d24d86262ed04e3049",
-  "nvs_schema": 18,
-  "commit": "1d3730ce2ba60a17131410e5869fc3a8d95955c9"
+  "file": "spatial-audio-link-v0.2.4-native-full.zip",
+  "bytes": 3300199,
+  "sha256": "68222ae707856083a7c3a8ffde7e5909f43724b7b205ffef12ca0447c5ca1670",
+  "download_url": "https://github.com/clyu622/cllab-link-releases/releases/download/v0.2.4/spatial-audio-link-v0.2.4-native-full.zip",
+  "sha256sums_url": "https://github.com/clyu622/cllab-link-releases/releases/download/v0.2.4/SHA256SUMS",
+  "app_sha256": "488509a8fc7748eb5a09b642739d002d1f4636156cfde33998a122df1aa72c84",
+  "nvs_schema": 20,
+  "commit": "406594647a25abef1613cedadcb4df5fb8df03aa"
 }
